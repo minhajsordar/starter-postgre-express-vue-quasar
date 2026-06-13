@@ -1,0 +1,6 @@
+{
+  "watch": ["backend"],
+  "ext": "js,json",
+  "ignore": ["backend/db/migrations"],
+  "env": { "NODE_ENV": "development" }
+}
